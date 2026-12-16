@@ -1,6 +1,6 @@
 ## Hi, I'm Alberto Hermosillo
 
-**Senior Frontend Engineer** · React · Next.js · TypeScript · React Native
+**Senior Frontend Engineer** · React · Next.js · TypeScript · React Native<br>
 📍 Mazatlán, México · Open to remote roles
 
 I build production web and mobile products. Over 5+ years I've shipped for fintech ([Spin by OXXO](https://www.spinbyoxxo.com.mx), used by millions in Mexico), CRM, construction-tech, and oil & gas. I care about component architecture, design systems, performance, and testing. On the backend I work with Node.js, Laravel, PostgreSQL, and Firebase, so I can take features from start to finish. I also use AI tools every day: Cursor, Claude Code, Codex, the OpenAI API, agents, and MCP.
