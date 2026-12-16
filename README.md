@@ -22,7 +22,7 @@ I build production web and mobile products. Over 5+ years I've shipped for finte
 ### Experience
 
 - **Exagono Software**: Frontend Engineer (2025 to present). Plan 2040 CRM App, shared UI kit with 30+ components (~25% less duplicated work)
-- **Spin by OXXO (FEMSA)**: Frontend Engineer, React Native (2023 to 2024). Fintech flows for millions of users, ~20% faster startup
+- **Spin by OXXO (FEMSA)**: Frontend Engineer, React Native (2023 to 2025). Fintech flows for millions of users, ~20% faster startup
 - **iBUILD Global, Inc.**: Frontend Engineer, React (2022 to 2023). Construction-tech platform with payments released by milestone
 - **Cotemar**: Frontend Engineer, React Native (2021 to 2022). Mobile app for teams in offshore oil & gas operations
 
