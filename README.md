@@ -16,7 +16,7 @@ I build production web and mobile products. Over 5+ years I've shipped for finte
 
 ### Featured projects
 
-- **[alberto-portfolio](https://github.com/alberthermdev/alberto-portfolio)**: my portfolio in English and Spanish, built with Next.js 16, React 19, TypeScript, Tailwind CSS 4, Framer Motion, and React Three Fiber, using a clean architecture (data / domain / presentation). [Live site →](https://alberto-portfolio-liard.vercel.app)
+- **[alberto-portfolio](https://github.com/alberthermdev/alberto-portfolio)**: my portfolio in English and Spanish, built with Next.js 16, React 19, TypeScript, Tailwind CSS 4, Framer Motion, and React Three Fiber, using a clean architecture (data / domain / presentation). [Live site →](https://alberto-portfolio-liard.vercel.app/?utm_source=github)
 - **[social-app](https://github.com/alberthermdev/social-app)**: a messaging app for iOS, Android, and web built with React Native and Expo. It uses Firebase (Auth, Firestore, Storage), Zustand, TanStack Query, React Hook Form with Zod, and i18n, with a clean architecture for each feature and EAS Build running on GitHub Actions.
 
 ### Experience
@@ -28,4 +28,4 @@ I build production web and mobile products. Over 5+ years I've shipped for finte
 
 ### Let's connect
 
-[Portfolio](https://alberto-portfolio-liard.vercel.app) · [LinkedIn](https://www.linkedin.com/in/alberto-hermosillo) · [alberto.hermosillo.dev@gmail.com](mailto:alberto.hermosillo.dev@gmail.com)
+[Portfolio](https://alberto-portfolio-liard.vercel.app/?utm_source=github) · [LinkedIn](https://www.linkedin.com/in/alberto-hermosillo) · [alberto.hermosillo.dev@gmail.com](mailto:alberto.hermosillo.dev@gmail.com)
